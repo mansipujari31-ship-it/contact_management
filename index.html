@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Contact Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>Contact Management System</h2>
+
+    <form id="contactForm">
+        <input type="text" id="name" placeholder="Enter Name" required>
+        <input type="text" id="phone" placeholder="Enter Phone Number" required>
+        <input type="email" id="email" placeholder="Enter Email">
+        <button type="submit">Add Contact</button>
+    </form>
+
+    <input type="text" id="search" placeholder="Search Contact">
+
+    <table>
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Phone</th>
+                <th>Email</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+        <tbody id="contactList"></tbody>
+    </table>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
